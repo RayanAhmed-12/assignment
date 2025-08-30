@@ -1,0 +1,106 @@
+
+
+.container a img{
+    height: 80px;
+    width: 90px;
+    border-radius: 100px;
+
+}
+
+.con{
+    padding: 10px;
+    border-bottom: 1px solid;
+    
+}
+.con .list ul li{
+    margin: 10px;
+    font-size: larger;
+}
+
+.con .list nav form button{
+    padding: 10px;
+    background-color: rgba(0, 162, 255, 0.438);
+    color: black;
+    font-size: larger;
+    color: white;
+}
+
+.section {
+    height: 500px !important;
+    
+}
+
+.section .row .images .class{
+    height: 450px !important;
+}
+
+
+
+
+.footer{
+  display: flex;
+  /* margin: 20px; */
+  justify-content: space-around;
+  background-color:gray;
+  height: 400px;
+  width: 100%;
+  
+  
+  
+  
+}
+
+
+.footer div ul li{
+  list-style: none;
+  text-decoration: none;
+  /* color: white; */
+  margin: 0px 0px 25px;
+  
+}
+
+
+.footer ul li a{
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: larger;
+ 
+}
+
+
+.footer div h1,h3{
+  color: white;
+  font-weight: 900;
+}
+
+.footer div{
+  margin: 20px;
+  
+}
+
+
+.foo-bottom {
+  height: 40px;
+  color: white;
+  background-color: #222;
+  padding: 10px;
+  text-align: center;
+  
+}
+
+.foo-bottom p{
+  
+  font-weight: bold;
+}
+
+.footer div img{
+  height: 25px;
+  border-radius: 8px;
+  
+}
+
+
+.images .row .images2 img{
+  height: 200px;
+}
